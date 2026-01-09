@@ -14,6 +14,10 @@ The project demonstrates backend API design, client–server interaction, and ga
 ▶️ **Watch the demo:**
 
 
+https://github.com/user-attachments/assets/cc772e71-6692-447a-aa03-e38644340819
+
+
+
 ---
 
 ## 🧩 Project Overview
